@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Birthday Osaaa</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Ubuntu:wght@400;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons+Sharp" rel="stylesheet">
+
+  <style>
+    body {
+      font-family: Helvetica;
+      margin: 0;
+      padding: 0;
+      background: linear-gradient(#d68cea, #ed7fd1);
+      overflow-x: hidden;
+    }
+
+    /* ===================
+       OPENING CARD
+    =================== */
+    .open {
+      position: fixed;
+      inset: 0;
+      background: #e893d0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      backdrop-filter: blur(5px);
+      z-index: 10;
+    }
+
+    .card {
+      background: white;
+      padding: 30px;
+      text-align: center;
+      border-radius: 20px;
+      width: 250px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: scale(1.05);
+    }
+
+    .card img {
+      width: 200px;
+      margin: 10px 0;
+    }
+
+    /* ===================
+       BAGIAN ATAS
+    =================== */
+    #jdl {
+      color: white;
+      text-shadow: 2px 2px 2px black;
+    }
+    
+    .atas {
+      text-align: center;
+      margin-top: 50px;
+    }
+
+    .atas img {
+      width: 160px;
+      animation: float 3s infinite ease-in-out;
+    }
+    
+    #jdldlm {
+      color: skyblue;
+      text-shadow: 2px 2px 2px black;
+    }
+
+    @keyframes float {
+      0% { transform: translateY(0); }
+      50% { transform: translateY(-10px); }
+      100% { transform: translateY(0); }
+    }
+
+    /* ===================
+       PARAGRAF ANIMASI
+    =================== */
+    p {
+      background: white;
+      margin: 20px auto;
+      padding: 20px;
+      width: 85%;
+      max-width: 600px;
+      border-radius: 15px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+      opacity: 0;
+      transform: translateY(20px);
+      transition: 0.6s;
+    }
+
+    p.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* LOVE BUTTON */
+    i {
+      color: crimson;
+      cursor: pointer;
+      font-size: 28px;
+    }
+
+    .imageOsa {
+      max-width: 49%;
+      height: 100%;
+      display: inline-block; /* Diubah ke inline-block agar rapi berdampingan */
+      margin: 0 auto;
+      padding-top: 10px;
+    }
+
+    .videoOsa {
+      width: 100%;       
+      height: auto;     
+      display: block;
+      align-items: center;
+    }
+
+    #audioControl {
+      position: fixed;
+      top: 15px;
+      right: 15px;
+      background: white;
+      padding: 10px 14px;
+      border-radius: 50%;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+      cursor: pointer;
+      font-size: 20px;
+      z-index: 20;
+      user-select: none;
+    }
+
+    #popupOverlay {
+      position: fixed;
+      inset: 0;
+      background: rgba(0,0,0,0.5);
+      display: none;
+      justify-content: center;
+      align-items: center;
+      z-index: 30;
+    }
+
+    #popupBox {
+      background: white;
+      padding: 25px;
+      width: 85%;
+      max-width: 400px;
+      border-radius: 20px;
+      text-align: center;
+      animation: scaleIn 0.3s ease;
+    }
+
+    @keyframes scaleIn {
+      from {
+        transform: scale(0.7);
+        opacity: 0;
+      }
+      to {
+        transform: scale(1);
+        opacity: 1;
+      }
+    }
+
+    #popupBox button {
+      margin-top: 15px;
+      padding: 8px 20px;
+      border: none;
+      border-radius: 20px;
+      background: crimson;
+      color: white;
+      cursor: pointer;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="open" id="openBox">
+    <div class="card" onclick="openCard()">
+      <h2>HALO OSAAA MET ULANG TAHUN SAYAANGKUU</h2>
+      <img src="https://dekatutorial.github.io/spesial_mail.png" alt="">
+      <h3>Buka Pesannya, pencet aja</h3>
+    </div>
+  </div>
+
+  <div class="atas">
+    <h1 id="jdl">SELAMAT ULANG TAHUN OSA</h1>
+    <img src="https://dekatutorial.github.io/spesial_stikerUltah.png">
+    <h2 id="jdldlm">Ucapannya Banyak, Bisa Scroll kebawah ya osaa 👇</h2>
+  </div>
+
+  <p>JANNUARI - DESEMBER <br>
+    Halo osa ini belum lama kita pas itu ban nya bocor jadi harus jalan kaki jauh banget yaaa, walaupun bener kata ude ujung ujungnya kita harusnya langsung pulang aja. Osa ini foto diem diemkan, timakasi yaa osa, ude tau makanya hp ude dibawa osa terus langsung abis batrenyaa. Btw pas saat iu kita kan jalan kaki jauh banget ganti gantian dapet tau 2-3 kilometer mah, mayan yaaa osa buat ngurusin badan sekalian. Osa semangat terus yaaa sama ude jangan betmut, kayak gini jadinya enak mainnya walaupun cape banget. Hehe maaf yaa osa motor ude tewas jadi bikin cape. <br>
+    <img src="image/osa12.jpeg" alt="osa12" class="imageOsa"><img src="image/osa11.jpeg" alt="osaosa1" class="imageOsa"><img src="image/osa19.jpeg" alt="osa19" class="imageOsa">
+  </p>
+  <p>NOVEMBER <br>
+    Timakasih sayangku osaa udah mau nemenin ude ke event jasso buat persiapan ke jepang. Doain ude juga yaa osa bisa kejepang, kamu juga ude doain semoga sukses psikolog. Maaf yaa osa pulangnya ude sempet ngomel dikit, abisnya osa betmut siii hehe. Kamu nanti kalo mau jalan jalan jauh nnati ngajaknya gini juga yaaa, ada alasannya buat belajar atau ga ikut event biar ga main doang. Nanti kalo dah ada duitbanya jalan jalan lagi yaa osa kita keliling yang jauh. Timakasi cantikku sayangku cintahku mau menemani perjalanan ude. Ude juga akan pasti menemani pejalanan osa, semangat yaa osaa. <br>
+    <img src="image/osa9.jpeg" alt="osa9" class="imageOsa"><img src="image/osa10.jpeg" alt="osa10" class="imageOsa">
+  </p>
+  <p>AGUSTUS - SEPTEMBER <br>
+    Ini waktu kita tour campus di pradita yaaa osaa hehe. Tuh osaaa kalo ngajak ude jalan jalan jauh gapapa asalkan kayak ada tujuan belajar atauga event biarga main doang biar seru. Semoga nanti kita setelah kuliah bisa bareng terus yaaa osa. Ude masih kep Timakasih banyak yaa osa gantungan kuncinya. Maaf yaa osa ude cuman simpen di tas ga ude pake soalnya malu hehe, ude gamau di publish atau pamer secara sengaja malu ditanyain. Tapi ude bakal terima semua kok emberian osa, ude terima semua kan, pakenya nanti kalo ude udah berani publish dengan sengaja. timakasih banyak yaa osa atas semua hadiah yang telah osa kasih ke ude. Ude saayaaanggg osaaa. <br>
+    <img src="image/osa5.jpeg" alt="osa5" class="imageOsa"><img src="image/osa6.jpeg" alt="osa6" class="imageOsa"><img src="image/osa7.jpeg" alt="osa7" class="imageOsa"><img src="image/osa8.jpeg" alt="osa8" class="imageOsa">
+  </p>
+  <p>APRIL <br>
+    Yippiiee kita sudah ke TMII berdua doanng yaaa osaaa,hihi lucukan kita main bareng tapi disana  jalan jalan doang jauh cape mutermuternya soalnya kita kan jalan kaki terus, ga kedapatan warawiri. Timakasii yaa osaaa sudah ngajak ude pergi berlibur walaupun ude sukanya dirumah hehe soalnya nyenyak mau bobo bareng osa. Timakasii cantikku maaf yaa osaa ude gasuka jalan jalan. Tapi kalo sama osa ude suka kok. Osaaa nonono banyak betmut yaa kan sebenernya kita udah sering jalan jalan. Timakasii yaaa cantikku karna sudah ngajak ude jalan jalan dan melihat dunia, sayyaaaaannnggg osaaa. Nanti kalo dah punya penghasilan besar kita keliling dunia yaaa. <br>
+    <img src="image/osa4.jpeg" alt="osa4" class="imageOsa"><img src="image/osa3.jpeg" alt="osa3" class="imageOsa"> 
+  </p>
+  <p>FEBRUARI <br>
+    Nihhhh kebazar tomang yang osaaa mauuuuu. Tuh udah banyakkan kita sebenarnya jalan jalan. Kamu jangan bilang kita dah jarang jalan jalan yaaa osaaa. Hihi disini cuman jalan jalan kecilan siii naik biang lala sama putar ombak aja. Disini nihhh ude ngasih hadiah boneka kecil untuk osaaa hehe. Untung dapat satu boneka yaa pas itu main capit boneka, tapi osaa suka ga sii ama bonekanya kok ga dibawa bobo. Timakasi yaa osa udah ngajakin ude main ke baza, ude udah jarang banget main kebazar kayak gini. Karna sakit badannya kalo ketempatrame dan berisik kayak gini. Tapi gapapa ude tetep seneng dan suka soalnya bareng osa mainnya. Timaksiii cantiikku sayaangku sudah mewarnai hidup aku hehehe. <br>
+    <img src="image/osa2.jpeg" alt="osa2" class="imageOsa">
+  </p>
+  <p>Sudah selesai deh sayangku semua ucapannya. Timakasii yaa cantiikku sudah mau terus mau nemenin ude. Maaf banget yaa osa ude kadang ngomelin osaa. Osaa jangan sedih sedih yaaa semangat terus sama ude. Ude juga janji pasti akan samaosa terus sampai kapanpun. Semoga kita bisa sama sama terus yaa sayangku. Kamu gaboleh sering sering betmut yaa sayangku osaaa, gaboleh nakal nakal nanti ude hap. Timakasii banyak sayangku cantkku cintahku osaaa telah membersamai ude. Nanti kalo udah kuliah osa jangan ninggalin ude yaaa, ude juga ga akan ninggalin osa. ude mau sama osa teruss pokoknya. Kalo sibuk tugas gapapa, harus sukses dulu pokoknya. LOPYU CINTAHKU CANTIKKU SAYANGKU OSAA</p>
+  <p>Kenangan Kita Nih osaaa Jangan Dilupain Yaa Sayangku</p>
+  <p><img src="image/osa1.jpeg" alt="osa1" class="imageOsa"> <img src="image/osa13.jpeg" alt="osa13" class="imageOsa"> <img src="image/osa14.jpeg" alt="osa14" class="imageOsa"> <img src="image/osa15.jpeg" alt="osa15" class="imageOsa"> <img src="image/osa16.jpeg" alt="osa16" class="imageOsa"> <img src="image/osa17.jpeg" alt="osa17" class="imageOsa"> </p>
+  <p><img src="image/osa18.jpeg" alt="osa18" class="imageOsa"> <img src="image/osa20.jpeg" alt="osa20" class="imageOsa"> <img src="image/osa21.jpeg" alt="osa21" class="imageOsa"> <img src="image/osa22.jpeg" alt="osa22" class="imageOsa"> <img src="image/osa23.jpeg" alt="osa23" class="imageOsa"> <img src="image/osa24.jpeg" alt="osa24" class="imageOsa"> </p>
+  <p>Pencet love nya!
+    <i class="material-icons-sharp" onclick="loveClick()">favorite</i> </p>
+  <p>sebelum play videonya, matiin dulu backsoundnya di kanan atas. Pakai fullscreen juga <br>
+    <video controls class="videoOsa">
+      <source src="video/osa1.mp4" type="video/mp4">
+      Browser Anda tidak mendukung tag video.
+    </video> </p>
+  <p> <video controls class="videoOsa">
+      <source src="video/osa2.mp4" type="video/mp4">
+      Browser Anda tidak mendukung tag video.
+    </video> </p>
+  <p> <video controls class="videoOsa">
+      <source src="video/osa3.mp4" type="video/mp4">
+      Browser Anda tidak mendukung tag video.
+    </video> </p>
+
+
+  <div id="audioControl" onclick="toggleMusic()">
+  🔊
+  </div>
+
+  <div id="popupOverlay">
+    <div id="popupBox">
+      <h3>💌 Pesan buat Sayangku osaa</h3>
+      <p id="typingText"></p>
+      <button onclick="closePopup()">Tutup</button>
+    </div>
+  </div>
+
+  <script>
+    // ================================
+    // 1. Animasi masuk saat di-scroll
+    // ================================
+    function revealOnScroll() {
+      const elements = document.querySelectorAll("p");
+      const trigger = window.innerHeight - 100;
+      
+      elements.forEach(el => {
+        const top = el.getBoundingClientRect().top;
+        if (top < trigger) el.classList.add("show");
+      });
+    }
+
+    window.addEventListener("scroll", revealOnScroll);
+    revealOnScroll();
+
+    // ================================
+    // 2. Fungsi pembuka kartu
+    // ================================
+    function openCard() {
+      const box = document.getElementById("openBox");
+      box.style.opacity = "0";
+      setTimeout(() => {
+        box.style.display = "none";
+      }, 400);
+
+      playMusic();
+    }
+
+    // ================================
+    // 3. Pemutar musik
+    // ================================
+    let audio;
+    let isMusicOn = true;
+
+    function playMusic() {
+      audio = new Audio("sound/laguSempurna.mp3"); 
+      audio.loop = true;
+      audio.volume = 0.6;
+      audio.play();
+    }
+
+    function toggleMusic() {
+      const btn = document.getElementById("audioControl");
+
+      if (!audio) return;
+
+      if (isMusicOn) {
+        audio.pause();
+        btn.textContent = "🔇";
+      } else {
+        audio.play();
+        btn.textContent = "🔊";
+      }
+
+      isMusicOn = !isMusicOn;
+    }
+
+    // ================================
+    // 4. Fungsi love click
+    // ================================
+    const message = "Selamat ulang tahun sayangku cantikku osaa. Semoga rezekinya semakin lancar. Semoga apa yang diharapkan dikabulkan dengan Allah. Semoga sukses terus. Semoga osa semakin menjadi lebih baik terus dari sebelumnya. Mohon maaf yaa osa ude banyak salahnya. Semoga kita sama sama terus yaaa sayangku, Bismillahirrahmanirrahim. lopyu sayangku osa ❤️❤️❤️";
+
+    let typingIndex = 0;
+    let typingInterval;
+
+    function loveClick() {
+      document.getElementById("popupOverlay").style.display = "flex";
+      document.getElementById("typingText").textContent = "";
+      typingIndex = 0;
+
+      typingInterval = setInterval(typeEffect, 60);
+    }
+
+    function typeEffect() {
+      const textElement = document.getElementById("typingText");
+
+      if (typingIndex < message.length) {
+        textElement.textContent += message.charAt(typingIndex);
+        typingIndex++;
+      } else {
+        clearInterval(typingInterval);
+      }
+    }
+
+    function closePopup() {
+      document.getElementById("popupOverlay").style.display = "none";
+      clearInterval(typingInterval);
+    }
+  </script>
+</body>
+</html>
